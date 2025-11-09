@@ -1,0 +1,43 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords" content="HTML , Tailwind CSS and JavaScript">
+    <meta name="description" content="Create Testimonial using html Tailwind CSS and JavaScript">
+    <title>Testimonial</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" 
+    integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw==" 
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="./image/image icon url.png">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <section class="bg-yellow-300 w-full h-screen flex justify-center items-center">
+        <article class=" relative w-full h-screen flex justify-center items-center select-none">
+            <div class="absolute w-[500px] h-[200px] bg-[rgba(41,15,2,0.6)] px-3 border-[0.5px] border-[rgba(57,24,7,0.1)] shadow-lg shadow-[rgba(57,24,7,0.5)]">
+                <div class=" w-full h-[1.5px] bg-[rgba(184,151,135,0.2)] mt-10 rounded-full"></div>
+            </div>
+            <div class="box-container absolute w-[400px] bg-[#371909] mb-12 shadow-2xl shadow-amber-950 border-[1.5px] border-amber-950">
+                <div class=" flex justify-between items-center px-4 mt-4 image-user">
+                    <span class="h-[0.9px] w-[39%] bg-[rgba(101,77,3,0.5)] rounded-full"></span>
+                    <img class="w-[15%] rounded-full border-[0.1px] border-[rgba(101,77,3,0.5)]" src="./image/user one.jpeg" alt="image">
+                    <span class="h-[0.9px] w-[39%] bg-[rgba(101,77,3,0.5)] rounded-full"></span>
+                </div>
+                <p class="description text-center px-7 text-[#806332] text-sm mt-2">Jonh Davisson is a visionary creator who brings stories to life through expressive character design. As the founder, he leads his team with passion for originality, emotion.</p>
+                <h3 class="name text-center text-yellow-500 font-bold py-2">Jonh Davisson</h3>
+                <p class="job text-center text-[#806332] text-sm italic">Founder / Character Designer</p>
+                <span class="stars flex justify-center mt-4 text-sm text-yellow-300 gap-1 mb-4">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </span>
+                <button class="btn-next group absolute w-[30px] h-[30px] cursor-pointer rounded-full top-1/2 -right-4 text-[12px] bg-amber-900 text-amber-500"><i class="fa-solid fa-arrow-right transition-all ease-linear duration-200 group-hover:translate-x-1.5"></i></button>
+                <button class="btn-prev group absolute w-[30px] h-[30px] cursor-pointer rounded-full bg-amber-900 top-1/2 -left-4 text-[12px] text-amber-500"><i class="fa-solid fa-arrow-left transition-all ease-linear duration-200 group-hover:-translate-x-1.5"></i></button>
+            </div>
+        </article>
+    </section>
+</body>
+<script src="./main.js"></script>
+</html>
